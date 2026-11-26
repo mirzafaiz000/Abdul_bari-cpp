@@ -15,3 +15,4 @@
 - Nov 23: Completing IDT Assignment
 - Nov 24: Preparing for Constituition Presentation
 - Nov 25: Completing Nasscom course
+- Nov 26: Preparing for Electronics Presentation
