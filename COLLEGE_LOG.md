@@ -17,3 +17,4 @@
 - Nov 25: Completing Nasscom course
 - Nov 26: Preparing for Electronics Presentation
 - Nov 27: Preparing for Maths Presentation
+- Nov 28: Preparing for IDP Presentation
