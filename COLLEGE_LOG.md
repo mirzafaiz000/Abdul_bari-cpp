@@ -18,3 +18,4 @@
 - Nov 26: Preparing for Electronics Presentation
 - Nov 27: Preparing for Maths Presentation
 - Nov 28: Preparing for IDP Presentation
+- Nov 29: Preparing for English Activity
