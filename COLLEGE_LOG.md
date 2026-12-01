@@ -21,3 +21,4 @@
 - Nov 29: Preparing for English Activity
 - Nov 30: Preparing for Chemistry Presentation
 - Dec 01: Preparing for English test
+- Dec 02: Preparing for Placement training test
