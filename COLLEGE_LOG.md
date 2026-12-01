@@ -20,3 +20,4 @@
 - Nov 28: Preparing for IDP Presentation
 - Nov 29: Preparing for English Activity
 - Nov 30: Preparing for Chemistry Presentation
+- Dec 01: Preparing for English test
