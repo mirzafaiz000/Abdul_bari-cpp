@@ -22,3 +22,4 @@
 - Nov 30: Preparing for Chemistry Presentation
 - Dec 01: Preparing for English test
 - Dec 02: Preparing for Placement training test
+- Dec 03: Working on banking system project
