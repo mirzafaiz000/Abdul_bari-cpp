@@ -24,3 +24,4 @@
 - Dec 02: Preparing for Placement training test
 - Dec 03: Working on banking system project
 - Dec 04: Working on banking system project
+- Dec 05: Working on banking system project
