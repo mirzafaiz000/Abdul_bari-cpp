@@ -30,3 +30,4 @@
 - Dec 08: Working on banking system project
 - Dec 09: Working on banking system project
 - Dec 10: Working on banking system project
+- Dec 11: Working on banking system project
