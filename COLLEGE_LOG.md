@@ -31,3 +31,4 @@
 - Dec 09: Working on banking system project
 - Dec 10: Working on banking system project
 - Dec 11: Working on banking system project
+- Dec 12: Preparing for Chemistry practical examination 
