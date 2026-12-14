@@ -32,3 +32,4 @@
 - Dec 10: Working on banking system project
 - Dec 11: Working on banking system project
 - Dec 12: Preparing for Chemistry practical examination 
+- Dec 12: Preparing for CAED practical examination
