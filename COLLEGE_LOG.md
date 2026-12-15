@@ -34,3 +34,4 @@
 - Dec 12: Preparing for Chemistry practical examination 
 - Dec 13: Preparing for CAED practical examination
 - Dec 14: Preparing for Python practical examination
+- Dec 15: Preparing for Constitution examination
