@@ -35,4 +35,5 @@
 - Dec 13: Preparing for CAED practical examination
 - Dec 14: Preparing for Python practical examination
 - Dec 15: Preparing for Constitution examination
-- Dec 15: Preparing for Nasscom examination
+- Dec 16: Preparing for Nasscom examination
+- Dec 17: Preparing for IDP Presentation
