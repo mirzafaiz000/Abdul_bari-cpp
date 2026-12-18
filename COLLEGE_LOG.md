@@ -38,3 +38,4 @@
 - Dec 16: Preparing for Nasscom examination
 - Dec 17: Preparing for IDP Presentation
 - Dec 18: Preparing for CAED Assignment 
+- Dec 19: Preparing for Math Quiz 
