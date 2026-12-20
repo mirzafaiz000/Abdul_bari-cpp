@@ -39,3 +39,4 @@
 - Dec 17: Preparing for IDP Presentation
 - Dec 18: Preparing for CAED Assignment 
 - Dec 19: Preparing for Math Quiz 
+- Dec 19: Preparing for Math Examination 
