@@ -40,4 +40,5 @@
 - Dec 18: Preparing for CAED Assignment 
 - Dec 19: Preparing for Math Quiz 
 - Dec 20: Preparing for Math Examination 
-- Dec 21: Preparing for Math Chemistry
+- Dec 21: Preparing for Chemistry Examination
+- Dec 22: Preparing for English Examination
