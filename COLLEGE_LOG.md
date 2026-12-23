@@ -43,3 +43,4 @@
 - Dec 21: Preparing for Chemistry Examination
 - Dec 22: Preparing for English Examination
 - Dec 23: Preparing for ECE Examination
+- Dec 24: Preparing for Constitution Examination
