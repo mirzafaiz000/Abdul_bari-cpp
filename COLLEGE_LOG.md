@@ -42,3 +42,4 @@
 - Dec 20: Preparing for Math Examination 
 - Dec 21: Preparing for Chemistry Examination
 - Dec 22: Preparing for English Examination
+- Dec 23: Preparing for ECE Examination
