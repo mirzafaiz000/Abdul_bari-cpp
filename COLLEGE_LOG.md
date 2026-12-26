@@ -46,3 +46,4 @@
 - Dec 24: Preparing for Constitution Examination
 - Dec 25: Preparing for Python Examination
 - Dec 26: Preparing for IDP Presentation
+- Dec 27: Preparing for RPDT Presentation
