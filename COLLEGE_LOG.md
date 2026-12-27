@@ -47,3 +47,4 @@
 - Dec 25: Preparing for Python Examination
 - Dec 26: Preparing for IDP Presentation
 - Dec 27: Preparing for RPDT Presentation
+- Dec 28: Completing Maths Assignment
