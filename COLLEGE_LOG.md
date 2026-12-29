@@ -48,3 +48,4 @@
 - Dec 26: Preparing for IDP Presentation
 - Dec 27: Preparing for RPDT Presentation
 - Dec 28: Completing Maths Assignment
+- Dec 29: Completing IDT Report
