@@ -49,3 +49,4 @@
 - Dec 27: Preparing for RPDT Presentation
 - Dec 28: Completing Maths Assignment
 - Dec 29: Completing IDT Report
+- Dec 30: Completing ESC Assignment
